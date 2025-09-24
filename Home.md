@@ -2,6 +2,8 @@ Welcome to the Screagle_Game wiki!
 
 Concept: Vampire Survivors Clone with Birds and Eggs
 
+View: Top down 2D game
+
 Resources: Heart system and Gold coins
 
 NPCS: Enemy spawns are randomized
